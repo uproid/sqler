@@ -1,4 +1,4 @@
-## Unreleased
+## 1.3.0
 - **SECURITY**: Fixed several SQL injection vectors (see `test/sqler_injection_test.dart`)
   - MySQL: backslash is now escaped and quotes are doubled (`''`) in `QVar` strings (previously `\'` could close the literal early)
   - `QVarLike` now uses the SQL dialect (it was always using MySQL escaping), escapes `\`, `%` and `_`, and adds `ESCAPE '\'` on SQLite
